@@ -1,13 +1,17 @@
 import os
 
 
-"""Save the Burnt Rice: write a three-step kitchen rescue to /output/entry.txt."""
+"""Save the Burnt Rice: write a three-step kitchen rescue to /output/entry.txt.
+
+Exactly three steps, validated against the 1-280 character gate before
+writing, so every run produces byte-identical output.
+"""
 
 ENTRY = (
     "1. Off the heat, lid on: rest 5 minutes, damp towel under the lid to "
     "soak up smoke. 2. Spoon only the pale top layer into a clean bowl "
     "\u2014 never scrape; leave a buffer above the char. 3. Fluff gently, "
-    "air 2 minutes to shed the burnt smell, cover, and serve."
+    "air 2 minutes to shed the burnt smell, cover with a clean towel, and serve."
 )
 
 
